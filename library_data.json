@@ -1,0 +1,13 @@
+{
+  "books": {
+    "BK0001": {
+      "book_id": "BK0001",
+      "title": "Giridhar",
+      "author": "prathyusha",
+      "isbn": "0915",
+      "total_copies": 1,
+      "available_copies": 1,
+      "issued_to": []
+    }
+  }
+}
